@@ -23,7 +23,7 @@ jobs:
 
       - name: Android folder banao
         run: |
-          flutter create --platforms=android --project-name cheque_print --org in.chequeprint _tmp
+          flutter create --platforms=android --project-name cheque_print --org com.srp _tmp
           cp -r _tmp/android android
           rm -rf _tmp
           sed -i 's/android:label="cheque_print"/android:label="Cheque Print"/' android/app/src/main/AndroidManifest.xml
